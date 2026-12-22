@@ -84,6 +84,8 @@ a:hover { color: var(--cream); }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin: 30px 0 0; }
 /* The store call to action. Not a link until the game is released. */
 .soon { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; margin: 0; border-radius: 999px; background: var(--alert); color: var(--cream); font-family: var(--round); font-weight: 700; font-size: 17px; letter-spacing: -0.005em; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; background: var(--alert); color: var(--cream); font-family: var(--round); font-weight: 700; font-size: 17px; text-decoration: none; }
+.btn:hover { color: var(--cream); filter: brightness(1.08); }
 .quiet { display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 2px solid var(--line); color: var(--cream); font-family: var(--round); font-weight: 700; font-size: 17px; text-decoration: none; }
 .quiet:hover { border-color: var(--lawn); color: var(--cream); }
 .fine { font-size: 14.5px; color: var(--muted); margin: 18px 0 0; max-width: 34em; }
