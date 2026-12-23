@@ -12,6 +12,7 @@ Live at <https://jakeintech.github.io/desire-lines-site/> (GitHub Pages, from `m
 | Privacy Policy (App Store privacy URL) | `/privacy-policy.html` |
 | Terms of Service | `/terms-of-service.html` |
 | Press kit | `/press.html` |
+| Desire paths, and a game about them | `/desire-path-game.html` |
 | Not found | `/404.html` |
 
 Keep the support and privacy URLs exactly as they are: App Store Connect points at them.

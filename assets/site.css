@@ -262,3 +262,9 @@ a:hover { color: var(--cream); }
 .steps.shots figure { margin: 0; }
 .steps.shots img { width: 100%; max-width: 330px; height: auto; margin: 0 auto; border-radius: 28px; border: 1px solid rgba(255, 255, 255, 0.14); display: block; }
 .steps.shots figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 12px; }
+
+/* Tables on reading pages */
+.table-wrap { overflow-x: auto; margin: 0 0 1em; }
+.doc table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.doc th, .doc td { text-align: left; padding: 10px 14px 10px 0; border-top: 2px solid var(--line); }
+.doc th { color: var(--cream); }
